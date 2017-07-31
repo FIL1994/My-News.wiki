@@ -1,1 +1,3 @@
 <hr>
+My News
+<hr>
